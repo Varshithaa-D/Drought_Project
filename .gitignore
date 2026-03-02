@@ -1,0 +1,6 @@
+__pycache__/
+*.npy
+*.tif
+*.keras
+*.h5
+GEE_Drought_Maps_2003_2024/
